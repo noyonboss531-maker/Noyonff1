@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>☆ Noyon ☆</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 500px;
+      margin: auto;
+      border: 5px solid black;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 28px;
+    }
+    .btn {
+      display: block;
+      width: 90%;
+      margin: 10px auto;
+      padding: 15px;
+      background: black;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 18px;
+    }
+    .btn:hover {
+      background: #333;
+    }
+    img {
+      width: 120px;
+      border-radius: 50%;
+      margin: 10px 0;
+    }
+    h2 {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>☆ Noyon ☆</h1>
+    <p>TikTok: @yourid</p>
+    <img src="https://i.ibb.co/6tH4g6j/default-profile.png" alt="Profile">
+
+    <p>
+      হাই আমি ☆Noyon☆,<br>
+      তোমাদের যাদের প্রয়োজন Download Tools, App, Cheats<br>
+      তারা নিচের বাটনে ক্লিক করে নিতে পারো।
+    </p>
+
+    <h2>↓ My All Apk And File ↓</h2>
+    <a href="#" class="btn">Download Game Booster</a>
+    <a href="#" class="btn">Download King Cheats</a>
+    <a href="#" class="btn">Download Sound Sampler</a>
+    <a href="#" class="btn">Download Shadow Bot</a>
+    <a href="#" class="btn">Download Proxy Server</a>
+    <a href="#" class="btn">Download Headshot Panel</a>
+  </div>
+</body>
+</html>
